@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" class="overflow-x-hidden">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>ABOUT NIKOLOZ | NIKOLOZ BAZIARY</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Montserrat', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+  </style>
+</head>
+<body class="min-h-dvh w-full bg-[#f4f4f4] text-neutral-900 antialiased overflow-x-hidden">
+
+  <button
+    id="menuBtn"
+    aria-label="OPEN MENU"
+    class="fixed top-4 left-4 z-50 w-10 h-10 bg-black/90 text-white flex items-center justify-center hover:bg-black transition"
+  >
+    <i class="fa-solid fa-bars text-base"></i>
+  </button>
+
+  <nav
+    id="drawer"
+    class="fixed inset-y-0 left-0 z-40 w-72 bg-neutral-950 text-white transform -translate-x-full transition-transform duration-300 p-8 pt-20 flex flex-col gap-5 text-sm tracking-widest uppercase"
+  >
+    <a href="./index.html#hero" class="hover:text-neutral-300">HOME</a>
+    <a href="./news.html" class="hover:text-neutral-300">NEWS</a>
+    <a href="./about.html" class="text-white font-semibold">ABOUT NIKOLOZ</a>
+    <a href="./social.html" class="hover:text-neutral-300">SOCIAL MEDIA</a>
+    <a href="./discography.html" class="hover:text-neutral-300">DISCOGRAPHY</a>
+    <a href="./rewards.html" class="hover:text-neutral-300">REWARDS</a>
+    <a href="./index.html#footer" class="hover:text-neutral-300">FOLLOW</a>
+  </nav>
+
+  <main class="max-w-3xl mx-auto px-5 py-16">
+    <div class="mb-4">
+      <a href="./index.html" class="inline-flex items-center gap-2 text-xs tracking-[0.2em] uppercase text-neutral-600 hover:text-black transition">
+        <i class="fa-solid fa-arrow-left"></i> BACK TO HOME
+      </a>
+    </div>
+
+    <h1 class="font-display font-normal text-4xl sm:text-5xl tracking-[0.14em] text-center uppercase mb-14">
+      ABOUT NIKOLOZ
+    </h1>
+
+    <article class="space-y-6 text-base sm:text-lg leading-relaxed text-neutral-800 border-t border-neutral-300 pt-10">
+      <p>
+        Nikoloz Baziary graduated from Sameba Public School in the Chokhatauri Municipality. At the same time, he studied at a six-year music school and trained with a vocal teacher.
+      </p>
+      <p>
+        On July 6–7, 2022, he performed at the 12th International Competition-Festival named after Giorgi Salukvadze and won the Grand Prix among participants from five countries.
+      </p>
+      <p>
+        The year 2023 became an important and successful period in his career. In the same year, he recorded several songs at home, through which the public got to know him better. Later, he filmed music videos by himself using a mobile phone, which helped increase his popularity.
+      </p>
+      <p>
+        From December 2023 to October 2025, he decided to take a break to protect his main instrument - his voice.
+      </p>
+    </article>
+  </main>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const drawer = document.getElementById('drawer');
+    menuBtn.addEventListener('click', () => {
+      drawer.classList.toggle('-translate-x-full');
+    });
+    drawer.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => drawer.classList.add('-translate-x-full'));
+    });
+  </script>
+</body>
+</html>
