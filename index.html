@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nikoloz Baziary | The Official Website</title>
+  <title>NIKOLOZ BAZIARY | THE OFFICIAL WEBSITE</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -30,218 +30,224 @@
     }
   </style>
 </head>
-<body class="bg-white text-neutral-900 antialiased">
+<body class="bg-white text-neutral-900 antialiased uppercase">
 
-  <!-- Top Menu Toggle -->
+  <!-- TOP MENU TOGGLE -->
   <button
     id="menuBtn"
-    aria-label="Open menu"
+    aria-label="OPEN MENU"
     class="fixed top-4 left-4 z-50 w-10 h-10 bg-black/90 text-white flex items-center justify-center hover:bg-black transition"
   >
     <i class="fa-solid fa-bars text-base"></i>
   </button>
 
-  <!-- Slide-out Navigation Drawer -->
+  <!-- SLIDE-OUT NAVIGATION DRAWER -->
   <nav
     id="drawer"
     class="fixed inset-y-0 left-0 z-40 w-72 bg-neutral-950 text-white transform -translate-x-full transition-transform duration-300 p-8 pt-20 flex flex-col gap-5 text-sm tracking-widest uppercase"
   >
-    <a href="#hero" class="hover:text-neutral-300">Home</a>
-    <a href="#grid" class="hover:text-neutral-300">Highlights</a>
-    <a href="#news" class="hover:text-neutral-300">News</a>
-    <a href="#discography" class="hover:text-neutral-300">Discography</a>
-    <a href="#chat" class="hover:text-neutral-300">Nikoloz Chat</a>
-    <a href="#footer" class="hover:text-neutral-300">Contact</a>
+    <a href="#hero" class="hover:text-neutral-300">HOME</a>
+    <a href="#news" class="hover:text-neutral-300">NEWS</a>
+    <a href="#about" class="hover:text-neutral-300">ABOUT NIKOLOZ</a>
+    <a href="#social-media" class="hover:text-neutral-300">SOCIAL MEDIA</a>
+    <a href="#discography" class="hover:text-neutral-300">DISCOGRAPHY</a>
+    <a href="#footer" class="hover:text-neutral-300">FOLLOW</a>
   </nav>
 
   <!-- HERO SLIDER -->
   <header id="hero" class="relative w-full h-[86vh] min-h-[540px] overflow-hidden bg-neutral-900 text-white">
     <div id="slides" class="flex w-full h-full transition-transform duration-500 ease-out">
-      <!-- Slide 1 -->
+      <!-- SLIDE 1 -->
       <div class="relative w-full h-full shrink-0 flex items-center justify-center text-center px-6">
         <img
           src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=1600&q=80"
-          alt="Holiday background"
+          alt="HOLIDAY BACKGROUND"
           class="absolute inset-0 w-full h-full object-cover brightness-50"
         />
         <div class="relative z-10 max-w-3xl">
-          <h1 class="font-display font-bold text-3xl sm:text-5xl md:text-6xl leading-tight drop-shadow">
-            Welcome To Nikoloz<br />Baziary’s Official<br />Website
+          <h1 class="font-display font-bold text-3xl sm:text-5xl md:text-6xl leading-tight drop-shadow uppercase">
+            WELCOME TO NIKOLOZ<br />BAZIARY’S OFFICIAL<br />WEBSITE
           </h1>
         </div>
       </div>
 
-      <!-- Slide 2 -->
+      <!-- SLIDE 2 -->
       <div class="relative w-full h-full shrink-0 flex items-center justify-center text-center px-6">
         <img
           src="https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=1600&q=80"
-          alt="Home for Christmas"
+          alt="HOME FOR CHRISTMAS"
           class="absolute inset-0 w-full h-full object-cover brightness-50"
         />
         <div class="relative z-10 max-w-3xl">
           <p class="text-xs sm:text-sm tracking-[0.28em] uppercase text-neutral-200 mb-3">
-            Out Now · Official EP
+            OUT NOW · OFFICIAL EP
           </p>
           <h2 class="font-display font-extrabold text-4xl sm:text-6xl tracking-wide uppercase">
-            Home For<br />Christmas
+            HOME FOR<br />CHRISTMAS
           </h2>
           <p class="mt-4 text-sm sm:text-base text-neutral-200 max-w-xl mx-auto">
-            Five timeless holiday classics recorded with warmth and heart by Nikoloz Baziary.
+            FIVE TIMELESS HOLIDAY CLASSICS RECORDED WITH WARMTH AND HEART BY NIKOLOZ BAZIARY.
           </p>
           <div class="mt-7 flex flex-wrap items-center justify-center gap-4">
             <a href="#discography" class="px-6 py-3 bg-white text-black text-xs font-semibold tracking-widest uppercase hover:bg-neutral-200 transition">
-              Listen Now
+              LISTEN NOW
             </a>
             <a href="#news" class="px-6 py-3 border border-white text-white text-xs font-semibold tracking-widest uppercase hover:bg-white/10 transition">
-              Read Release Note
+              READ RELEASE NOTE
             </a>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Vertical Brand Label -->
-    <div class="hidden sm:flex items-center fixed/absolute left-4 bottom-12 z-20 pointer-events-none">
-      <span class="vertical-name text-xs font-semibold text-white/80">NIKOLOZ BAZIARY</span>
+    <!-- VERTICAL BRAND LABEL -->
+    <div class="hidden sm:flex items-center absolute left-4 bottom-12 z-20 pointer-events-none">
+      <span class="vertical-name text-xs font-semibold text-white/80 uppercase">NIKOLOZ BAZIARY</span>
     </div>
 
-    <!-- Arrows -->
-    <button id="prevSlide" aria-label="Previous slide" class="absolute left-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 bg-black/50 hover:bg-black/80 text-white flex items-center justify-center">
+    <!-- ARROWS -->
+    <button id="prevSlide" aria-label="PREVIOUS SLIDE" class="absolute left-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 bg-black/50 hover:bg-black/80 text-white flex items-center justify-center">
       <i class="fa-solid fa-chevron-left"></i>
     </button>
-    <button id="nextSlide" aria-label="Next slide" class="absolute right-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 bg-black/50 hover:bg-black/80 text-white flex items-center justify-center">
+    <button id="nextSlide" aria-label="NEXT SLIDE" class="absolute right-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 bg-black/50 hover:bg-black/80 text-white flex items-center justify-center">
       <i class="fa-solid fa-chevron-right"></i>
     </button>
 
-    <!-- Dots -->
+    <!-- DOTS -->
     <div class="absolute bottom-5 inset-x-0 z-20 flex justify-center gap-2.5">
-      <button class="dot w-2.5 h-2.5 rounded-full bg-white" data-index="0" aria-label="Slide 1"></button>
-      <button class="dot w-2.5 h-2.5 rounded-full bg-white/40" data-index="1" aria-label="Slide 2"></button>
+      <button class="dot w-2.5 h-2.5 rounded-full bg-white" data-index="0" aria-label="SLIDE 1"></button>
+      <button class="dot w-2.5 h-2.5 rounded-full bg-white/40" data-index="1" aria-label="SLIDE 2"></button>
     </div>
   </header>
 
-  <!-- EDITORIAL GRID (MUSIC & UPDATES REMOVED) -->
+  <!-- EDITORIAL 2x2 GRID -->
   <main id="grid" class="max-w-6xl mx-auto px-4 py-10 space-y-6">
-    <!-- Top 2-column row -->
+    <!-- ROW 1: 1. NEWS | 2. ABOUT NIKOLOZ -->
     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-      <a id="news" href="#footer" class="group relative h-[460px] overflow-hidden bg-neutral-900 block">
+      <a id="news" href="#news-panel" class="group relative h-[420px] overflow-hidden bg-neutral-900 block">
         <img
           src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=1200&q=80"
-          alt="News"
+          alt="NEWS"
           class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
         />
         <span class="absolute bottom-6 right-6 bg-white text-black font-display font-bold text-sm tracking-widest uppercase px-5 py-2.5">
-          News
+          NEWS
         </span>
       </a>
 
-      <div class="grid grid-rows-2 gap-6 h-[460px]">
-        <a href="#footer" class="group relative overflow-hidden bg-neutral-900 block">
-          <img
-            src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1200&q=80"
-            alt="Sheet music"
-            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-          />
-        </a>
-
-        <a href="#footer" class="group relative overflow-hidden bg-neutral-900 block">
-          <img
-            src="https://images.unsplash.com/photo-1512389098783-66b81672f1f5?auto=format&fit=crop&w=1200&q=80"
-            alt="Home for Christmas Social Media"
-            class="w-full h-full object-cover brightness-75 group-hover:scale-105 transition duration-500"
-          />
-          <div class="absolute inset-0 flex flex-col justify-center px-6 text-white">
-            <p class="text-[11px] tracking-[0.22em] uppercase text-neutral-200">Out Now · Dec 18</p>
-            <h3 class="font-display font-extrabold text-2xl sm:text-3xl uppercase leading-tight mt-1">
-              Home For<br />Christmas
-            </h3>
-            <p class="text-[11px] tracking-[0.18em] uppercase text-neutral-200 mt-1">
-              Fireplace Stream · Dec 25
-            </p>
-          </div>
-          <span class="absolute bottom-4 right-4 bg-black text-white text-xs font-semibold tracking-wider px-4 py-2">
-            Social Media
-          </span>
-        </a>
-      </div>
-    </div>
-
-    <!-- Bottom row: Discography + Nikoloz Chat -->
-    <div id="discography" class="grid grid-cols-1 md:grid-cols-2 gap-6">
-      <a href="#footer" class="group relative h-[360px] overflow-hidden bg-neutral-900 block">
-        <img
-          src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1200&q=80"
-          alt="Discography"
-          class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-        />
-        <span class="absolute bottom-6 right-6 bg-black text-white font-display font-semibold text-sm tracking-wider px-5 py-2.5">
-          Discography
-        </span>
-      </a>
-
-      <a id="chat" href="#footer" class="group relative h-[360px] overflow-hidden bg-neutral-900 block">
+      <a id="about" href="#about-panel" class="group relative h-[420px] overflow-hidden bg-neutral-900 block">
         <img
           src="https://images.unsplash.com/photo-1481026469463-66327c86e544?auto=format&fit=crop&w=1200&q=80"
-          alt="Nikoloz Chat"
+          alt="ABOUT NIKOLOZ"
           class="w-full h-full object-cover brightness-75 group-hover:scale-105 transition duration-500"
         />
-        <div class="absolute bottom-6 right-6 bg-black text-white px-5 py-3 text-right">
-          <p class="text-[10px] tracking-[0.22em] uppercase text-neutral-300">Nikoloz Chat</p>
-          <p class="font-display font-bold text-sm tracking-widest uppercase">Join Now</p>
-        </div>
+        <span class="absolute bottom-6 right-6 bg-black text-white font-display font-bold text-sm tracking-widest uppercase px-5 py-2.5">
+          ABOUT NIKOLOZ
+        </span>
       </a>
     </div>
+
+    <!-- ROW 2: 3. SOCIAL MEDIA | 4. DISCOGRAPHY -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <a id="social-media" href="#footer" class="group relative h-[420px] overflow-hidden bg-neutral-900 block">
+        <img
+          src="https://images.unsplash.com/photo-1512389098783-66b81672f1f5?auto=format&fit=crop&w=1200&q=80"
+          alt="SOCIAL MEDIA"
+          class="w-full h-full object-cover brightness-75 group-hover:scale-105 transition duration-500"
+        />
+        <div class="absolute inset-0 flex flex-col justify-center px-6 text-white">
+          <p class="text-[11px] tracking-[0.22em] uppercase text-neutral-200">OUT NOW · DEC 18</p>
+          <h3 class="font-display font-extrabold text-2xl sm:text-3xl uppercase leading-tight mt-1">
+            HOME FOR<br />CHRISTMAS
+          </h3>
+          <p class="text-[11px] tracking-[0.18em] uppercase text-neutral-200 mt-1">
+            FIREPLACE STREAM · DEC 25
+          </p>
+        </div>
+        <span class="absolute bottom-6 right-6 bg-black text-white font-display font-bold text-sm tracking-widest uppercase px-5 py-2.5">
+          SOCIAL MEDIA
+        </span>
+      </a>
+
+      <a id="discography" href="#discography-panel" class="group relative h-[420px] overflow-hidden bg-neutral-900 block">
+        <img
+          src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1200&q=80"
+          alt="DISCOGRAPHY"
+          class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+        />
+        <span class="absolute bottom-6 right-6 bg-black text-white font-display font-bold text-sm tracking-widest uppercase px-5 py-2.5">
+          DISCOGRAPHY
+        </span>
+      </a>
+    </div>
+
+    <!-- SECTION DETAILS -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
+      <div id="news-panel" class="border border-neutral-200 p-6">
+        <h3 class="font-display font-bold text-base tracking-widest uppercase mb-3">NEWS</h3>
+        <p class="text-xs leading-relaxed text-neutral-700">
+          OFFICIAL UPDATES ON NIKOLOZ BAZIARY’S RELEASES: HOLIDAY EP HOME FOR CHRISTMAS OUT NOW, DAILY LYRIC VIDEOS, AND THE FIREPLACE EDITION STREAM ON DECEMBER 25.
+        </p>
+      </div>
+
+      <div id="about-panel" class="border border-neutral-200 p-6">
+        <h3 class="font-display font-bold text-base tracking-widest uppercase mb-3">ABOUT NIKOLOZ</h3>
+        <p class="text-xs leading-relaxed text-neutral-700">
+          NIKOLOZ BAZIARY IS AN INDEPENDENT VOCALIST AND PERFORMER FOCUSED ON LOWER-REGISTER EXPRESSION, MELISMATIC PHRASING, AND CLASSIC AND CONTEMPORARY STANDARDS.
+        </p>
+      </div>
+
+      <div id="discography-panel" class="border border-neutral-200 p-6">
+        <h3 class="font-display font-bold text-base tracking-widest uppercase mb-3">DISCOGRAPHY</h3>
+        <ul class="text-xs leading-loose text-neutral-700 space-y-1">
+          <li>EP: HOME FOR CHRISTMAS (2026)</li>
+          <li>SINGLE: IMAGINE (2026)</li>
+          <li>SINGLE: 500 MILES (2026)</li>
+          <li>SINGLE: WICKED GAME (2026)</li>
+        </ul>
+      </div>
+    </section>
   </main>
 
   <!-- FOOTER -->
   <footer id="footer" class="relative w-full py-20 px-6 bg-neutral-950 text-white overflow-hidden">
     <img
       src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1600&q=80"
-      alt="Crowd"
+      alt="CROWD"
       class="absolute inset-0 w-full h-full object-cover opacity-25 grayscale"
     />
     <div class="relative z-10 max-w-4xl mx-auto text-center">
       <h2 class="font-display font-extrabold text-3xl sm:text-5xl tracking-[0.18em] uppercase">
-        Nikoloz Baziary
+        NIKOLOZ BAZIARY
       </h2>
 
-      <div class="mt-7 flex items-center justify-center gap-5 text-lg">
-        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
-          <i class="fa-brands fa-youtube text-sm"></i>
-        </a>
-        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
-          <i class="fa-brands fa-instagram"></i>
-        </a>
-        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
+      <!-- FACEBOOK, INSTAGRAM, X, THREADS, TELEGRAM, YOUTUBE, SPOTIFY -->
+      <div class="mt-7 flex flex-wrap items-center justify-center gap-4 text-lg">
+        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="FACEBOOK" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
           <i class="fa-brands fa-facebook-f text-sm"></i>
         </a>
-        <a href="https://threads.net" target="_blank" rel="noopener" aria-label="Threads" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="INSTAGRAM" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://x.com" target="_blank" rel="noopener" aria-label="X" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
+          <i class="fa-brands fa-x-twitter text-sm"></i>
+        </a>
+        <a href="https://threads.net" target="_blank" rel="noopener" aria-label="THREADS" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
           <i class="fa-brands fa-threads"></i>
         </a>
-        <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
-          <i class="fa-brands fa-tiktok text-sm"></i>
-        </a>
-        <a href="https://t.me" target="_blank" rel="noopener" aria-label="Telegram" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
+        <a href="https://t.me" target="_blank" rel="noopener" aria-label="TELEGRAM" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
           <i class="fa-brands fa-telegram text-sm"></i>
         </a>
+        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YOUTUBE" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
+          <i class="fa-brands fa-youtube text-sm"></i>
+        </a>
+        <a href="https://open.spotify.com" target="_blank" rel="noopener" aria-label="SPOTIFY" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
+          <i class="fa-brands fa-spotify"></i>
+        </a>
       </div>
 
-      <div class="mt-8 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs text-neutral-300">
-        <a href="#news" class="hover:text-white">News</a>
-        <span>|</span>
-        <a href="#discography" class="hover:text-white">Music</a>
-        <span>|</span>
-        <a href="#hero" class="hover:text-white">About</a>
-        <span>|</span>
-        <a href="#grid" class="hover:text-white">Videos</a>
-        <span>|</span>
-        <a href="#chat" class="hover:text-white">Nikoloz Chat</a>
-        <span>|</span>
-        <a href="#footer" class="hover:text-white">Contact</a>
-      </div>
-
-      <p class="mt-6 text-[11px] text-neutral-400">
-        Copyright © 2026 Nikoloz Baziary. All Rights Reserved.
+      <p class="mt-8 text-[11px] text-neutral-400">
+        COPYRIGHT © 2026 NIKOLOZ BAZIARY. ALL RIGHTS RESERVED.
       </p>
     </div>
   </footer>
