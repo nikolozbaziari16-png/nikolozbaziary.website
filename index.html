@@ -164,4 +164,123 @@
             FIREPLACE STREAM · DEC 25
           </p>
         </div>
-        <span class="absolute bottom-6 right-6 bg-black text-white font-display font-bold text-sm tracking-widest uppercase px-5 py-2
+        <span class="absolute bottom-6 right-6 bg-black text-white font-display font-bold text-sm tracking-widest uppercase px-5 py-2.5">
+          SOCIAL MEDIA
+        </span>
+      </a>
+
+      <a id="discography" href="#discography-panel" class="group relative h-[420px] overflow-hidden bg-neutral-900 block">
+        <img
+          src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1200&q=80"
+          alt="DISCOGRAPHY"
+          class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+        />
+        <span class="absolute bottom-6 right-6 bg-black text-white font-display font-bold text-sm tracking-widest uppercase px-5 py-2.5">
+          DISCOGRAPHY
+        </span>
+      </a>
+    </div>
+
+    <!-- SECTION DETAILS -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
+      <div id="news-panel" class="border border-neutral-200 p-6">
+        <h3 class="font-display font-bold text-base tracking-widest uppercase mb-3">NEWS</h3>
+        <p class="text-xs leading-relaxed text-neutral-700">
+          OFFICIAL UPDATES ON NIKOLOZ BAZIARY’S RELEASES: HOLIDAY EP HOME FOR CHRISTMAS OUT NOW, DAILY LYRIC VIDEOS, AND THE FIREPLACE EDITION STREAM ON DECEMBER 25.
+        </p>
+      </div>
+
+      <div id="about-panel" class="border border-neutral-200 p-6">
+        <h3 class="font-display font-bold text-base tracking-widest uppercase mb-3">ABOUT NIKOLOZ</h3>
+        <p class="text-xs leading-relaxed text-neutral-700">
+          NIKOLOZ BAZIARY IS AN INDEPENDENT VOCALIST AND PERFORMER FOCUSED ON LOWER-REGISTER EXPRESSION, MELISMATIC PHRASING, AND CLASSIC AND CONTEMPORARY STANDARDS.
+        </p>
+      </div>
+
+      <div id="discography-panel" class="border border-neutral-200 p-6">
+        <h3 class="font-display font-bold text-base tracking-widest uppercase mb-3">DISCOGRAPHY</h3>
+        <ul class="text-xs leading-loose text-neutral-700 space-y-1">
+          <li>EP: HOME FOR CHRISTMAS (2026)</li>
+          <li>SINGLE: IMAGINE (2026)</li>
+          <li>SINGLE: 500 MILES (2026)</li>
+          <li>SINGLE: WICKED GAME (2026)</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="footer" class="relative w-full py-20 px-6 bg-neutral-950 text-white overflow-hidden">
+    <img
+      src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1600&q=80"
+      alt="CROWD"
+      class="absolute inset-0 w-full h-full object-cover opacity-25 grayscale"
+    />
+    <div class="relative z-10 max-w-4xl mx-auto text-center">
+      <h2 class="font-display font-extrabold text-3xl sm:text-5xl tracking-[0.18em] uppercase">
+        NIKOLOZ BAZIARY
+      </h2>
+
+      <!-- FACEBOOK, INSTAGRAM, X, THREADS, TELEGRAM, YOUTUBE, SPOTIFY -->
+      <div class="mt-7 flex flex-wrap items-center justify-center gap-4 text-lg">
+        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="FACEBOOK" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
+          <i class="fa-brands fa-facebook-f text-sm"></i>
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="INSTAGRAM" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://x.com" target="_blank" rel="noopener" aria-label="X" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
+          <i class="fa-brands fa-x-twitter text-sm"></i>
+        </a>
+        <a href="https://threads.net" target="_blank" rel="noopener" aria-label="THREADS" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
+          <i class="fa-brands fa-threads"></i>
+        </a>
+        <a href="https://t.me" target="_blank" rel="noopener" aria-label="TELEGRAM" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
+          <i class="fa-brands fa-telegram text-sm"></i>
+        </a>
+        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YOUTUBE" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
+          <i class="fa-brands fa-youtube text-sm"></i>
+        </a>
+        <a href="https://open.spotify.com" target="_blank" rel="noopener" aria-label="SPOTIFY" class="w-9 h-9 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition">
+          <i class="fa-brands fa-spotify"></i>
+        </a>
+      </div>
+
+      <p class="mt-8 text-[11px] text-neutral-400">
+        COPYRIGHT © 2026 NIKOLOZ BAZIARY. ALL RIGHTS RESERVED.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const drawer = document.getElementById('drawer');
+    menuBtn.addEventListener('click', () => {
+      drawer.classList.toggle('-translate-x-full');
+    });
+    drawer.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => drawer.classList.add('-translate-x-full'));
+    });
+
+    const slides = document.getElementById('slides');
+    const dots = document.querySelectorAll('.dot');
+    const totalSlides = dots.length;
+    let current = 0;
+
+    function goToSlide(index) {
+      current = (index + totalSlides) % totalSlides;
+      slides.style.transform = `translateX(-${current * 100}%)`;
+      dots.forEach((dot, i) => {
+        dot.classList.toggle('bg-white', i === current);
+        dot.classList.toggle('bg-white/40', i !== current);
+      });
+    }
+
+    document.getElementById('prevSlide').addEventListener('click', () => goToSlide(current - 1));
+    document.getElementById('nextSlide').addEventListener('click', () => goToSlide(current + 1));
+    dots.forEach((dot) => {
+      dot.addEventListener('click', () => goToSlide(Number(dot.dataset.index)));
+    });
+  </script>
+</body>
+</html>
