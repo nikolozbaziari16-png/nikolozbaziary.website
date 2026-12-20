@@ -59,21 +59,47 @@
       NEWS
     </h1>
 
-    <article class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center pb-14 border-b border-neutral-300">
-      <div class="md:col-span-6 overflow-hidden bg-neutral-900 aspect-[4/3]">
-        <img
-          src="./Untitled74_20260831155503.png"
-          alt="New Christmas LP Home For Christmas Out Now"
-          class="w-full h-full object-cover"
-        />
-      </div>
+    <div class="space-y-14">
+      <!-- Newest post: text left, 16:9 image right on desktop -->
+      <article class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center pb-14 border-b border-neutral-300">
+        <div class="md:col-span-6 order-2 md:order-1">
+          <h2 class="font-display font-bold text-xl sm:text-2xl leading-snug tracking-wide">
+            Full EP Yule Long Edition of “Home For Christmas” Out Today!
+          </h2>
+          <p class="mt-3 text-xs tracking-[0.2em] uppercase text-neutral-500">
+            25 December
+          </p>
+        </div>
 
-      <div class="md:col-span-6">
-        <h2 class="font-display font-bold text-xl sm:text-2xl leading-snug tracking-wide">
-          New Christmas LP “Home For Christmas” Out Now!
-        </h2>
-      </div>
-    </article>
+        <div class="md:col-span-6 order-1 md:order-2 overflow-hidden bg-neutral-900 aspect-video">
+          <img
+            src="./photo-output.jpeg"
+            alt="Full EP Yule Long Edition of Home For Christmas Out Today"
+            class="w-full h-full object-cover"
+          />
+        </div>
+      </article>
+
+      <!-- Previous post: image left, text right -->
+      <article class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center pb-14 border-b border-neutral-300">
+        <div class="md:col-span-6 overflow-hidden bg-neutral-900 aspect-[4/3]">
+          <img
+            src="./Untitled74_20260831155503.png"
+            alt="New Christmas LP Home For Christmas Out Now"
+            class="w-full h-full object-cover"
+          />
+        </div>
+
+        <div class="md:col-span-6">
+          <h2 class="font-display font-bold text-xl sm:text-2xl leading-snug tracking-wide">
+            New Christmas LP “Home For Christmas” Out Now!
+          </h2>
+          <p class="mt-3 text-xs tracking-[0.2em] uppercase text-neutral-500">
+            18 December
+          </p>
+        </div>
+      </article>
+    </div>
   </main>
 
   <script>
